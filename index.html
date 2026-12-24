@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="İstanbulopoli" />
+  <meta name="apple-mobile-web-app-title" content="Megapol" />
   <meta name="theme-color" content="#0b1724" />
-  <title>İSTANBULOPOLİ — 8 Kişilik Tarihi Semtler & Denetimli Emlak Oyunu</title>
+  <title>MEGAPOL — 8 Kişilik Tarihi Semtler & Online Emlak Oyunu</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
   <style>
@@ -336,7 +336,7 @@
         </div>
         <div class="min-w-0">
           <h1 class="font-display text-base sm:text-lg font-extrabold tracking-wide text-amber-300 truncate flex items-center gap-1.5">
-            <span>İSTANBULOPOLİ</span>
+            <span>MEGAPOL</span>
             <span class="text-[10px] font-sans font-bold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">8 Kişilik</span>
           </h1>
           <p class="text-[11px] text-slate-400 truncate hidden md:block">
@@ -396,7 +396,7 @@
                 </div>
               </div>
               <h2 class="font-display text-base sm:text-2xl md:text-3xl font-extrabold tracking-wider text-slate-900 leading-none">
-                İSTANBULOPOLİ
+                MEGAPOL
               </h2>
               <p class="text-[8px] sm:text-[10px] font-semibold uppercase tracking-widest text-amber-800 mt-0.5 hidden sm:block">
                 Dersaadet Emlak & Bağımsız Denetim
@@ -535,7 +535,7 @@
     <div class="bg-slate-900 border border-amber-500/40 rounded-2xl max-w-2xl w-full p-4 sm:p-5 shadow-2xl max-h-[86dvh] ios-scroll flex flex-col">
       <div class="text-center mb-3 shrink-0">
         <div class="inline-flex items-center justify-center w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-rose-700 text-2xl shadow-lg mb-1.5">🕌</div>
-        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-amber-300">İSTANBULOPOLİ — 8 Kişilik Sürüm</h2>
+        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-amber-300">MEGAPOL — 8 Kişilik Sürüm</h2>
         <p class="text-xs text-slate-300 mt-0.5">Balat'tan Sultanahmet'e 8 oyuncuya kadar oyna, bağımsız denetçi botlarla yarış veya Online Hamle Kodu paylaş!</p>
       </div>
 
@@ -761,7 +761,7 @@
   <div id="rulesModal" role="dialog" aria-modal="true" aria-label="Kurallar" class="hidden fixed inset-0 z-[70] modal-backdrop flex items-center justify-center p-3">
     <div class="bg-slate-900 border border-amber-500/40 rounded-2xl max-w-lg w-full p-5 shadow-2xl max-h-[82dvh] ios-scroll overflow-y-auto thin-scroll space-y-3 text-xs sm:text-sm text-slate-300">
       <div class="flex items-center justify-between pb-2 border-b border-slate-800">
-        <h3 class="font-display text-lg font-extrabold text-amber-300">📜 İstanbulopoli Kuralları</h3>
+        <h3 class="font-display text-lg font-extrabold text-amber-300">📜 Megapol Kuralları</h3>
         <button id="btnCloseRules" aria-label="Kapat" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold">✕</button>
       </div>
       <ul class="space-y-2 list-disc pl-4">
@@ -2474,7 +2474,7 @@
       const hdr = document.getElementById('inspectorHeader');
       hdr.style.background = color;
       hdr.style.color = darkText ? '#0f172a' : '#ffffff';
-      document.getElementById('inspectorSubtitle').textContent = tile.group ? GROUP_NAMES[tile.group] : 'İstanbulopoli Karesi';
+      document.getElementById('inspectorSubtitle').textContent = tile.group ? GROUP_NAMES[tile.group] : 'Megapol Karesi';
       document.getElementById('inspectorTitle').textContent = tile.name;
 
       let body = `<p class="text-xs text-slate-300 italic text-center">${escapeHtml(tile.desc)}</p>`;
@@ -3335,7 +3335,7 @@
           const base = window.location.href.split('?')[0].split('#')[0];
           const inviteUrl = `${base}?oda=${roomCode}`;
           if (navigator.share) {
-            navigator.share({ title: 'İSTANBULOPOLİ Canlı Oda', text: `İstanbulopoli odama katıl! Kod: ${roomCode}`, url: inviteUrl })
+            navigator.share({ title: 'MEGAPOL Canlı Oda', text: `Megapol odama katıl! Kod: ${roomCode}`, url: inviteUrl })
               .catch(() => copyTextSafe(inviteUrl, '🔗 Canlı oda davet linki kopyalandı!'));
           } else {
             copyTextSafe(inviteUrl, '🔗 Canlı oda davet linki kopyalandı!');
